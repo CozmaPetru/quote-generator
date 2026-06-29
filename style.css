@@ -1,0 +1,90 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'Poppins', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+                url("https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1600&q=80")
+                center/cover no-repeat;
+}
+
+.container{
+    width: 90%;
+    max-width: 750px;
+    background: rgba(255,255,255,0.12);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255,255,255,0.2);
+    border-radius: 20px;
+    padding: 40px;
+    text-align: center;
+    color: #fff;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.35);
+}
+
+.header{
+    margin-bottom: 35px;
+}
+
+.header h2{
+    display: inline-block;
+    padding: 12px 25px;
+    border: 2px solid #fff;
+    border-radius: 10px;
+    font-size: 1.8rem;
+    font-weight: 600;
+}
+
+.main-content{
+    margin-bottom: 30px;
+}
+
+.text-area{
+    font-size: 1.5rem;
+    line-height: 1.8;
+    font-style: italic;
+    margin-bottom: 30px;
+}
+
+.person{
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: #ffd166;
+    letter-spacing: 1px;
+}
+
+.button-area{
+    margin-top: 30px;
+}
+
+#new-quote{
+    background: #ff6b6b;
+    color: white;
+    border: none;
+    padding: 14px 35px;
+    font-size: 1rem;
+    font-weight: 600;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+#new-quote:hover{
+    background: #ff5252;
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(255,82,82,.4);
+}
+
+#new-quote:active{
+    transform: scale(.97);
+}
+
